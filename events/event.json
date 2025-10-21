@@ -1,0 +1,8 @@
+[
+  {
+    "EventBusName": "etl-vectors",
+    "Source": "etl-vectors-s1",
+    "DetailType": "message",
+    "Detail": "{\"message\":\"Hello World!\"}"
+  }
+]

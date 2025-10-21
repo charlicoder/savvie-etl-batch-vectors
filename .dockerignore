@@ -1,0 +1,15 @@
+__pycache__/
+__pycache__
+
+etl-vectors-s1.log
+
+*.pyc
+.venv/
+.venv*
+.env.example
+
+data/
+tests/
+test_*
+tmp/*
+notebooks
